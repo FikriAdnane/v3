@@ -1,0 +1,6 @@
+{
+  "name": "إضافة غامبول وستريميو - Stremio YouTube Addon",
+  "description": "إضافة Stremio ومحرك تحويل قنوات YouTube الرسمية إلى إضافة ستريميو متكاملة تدعم المسلسلات والمواسم والحلقات والذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

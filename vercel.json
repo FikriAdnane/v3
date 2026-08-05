@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/manifest.json",
+      "destination": "/api"
+    },
+    {
+      "source": "/catalog/:path*",
+      "destination": "/api"
+    },
+    {
+      "source": "/meta/:path*",
+      "destination": "/api"
+    },
+    {
+      "source": "/stream/:path*",
+      "destination": "/api"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
